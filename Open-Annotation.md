@@ -97,3 +97,7 @@ Output:
 	<http://pubannotation.org/PMC-48141-9-Ann-4> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T4> .
 }
 ~~~
+
+Issues:
+* Not correctly using prefixes for namespaces [technical issue]
+* Working on relations -- somewhat tricky because I want to change the semantics of how events are represented as compared to PubAnnotation (because PubAnnotation annotates the trigger word of an event alone as the event) [modelling issue]
