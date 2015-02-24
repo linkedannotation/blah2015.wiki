@@ -1,5 +1,7 @@
-[[PubAnnotation]]
-[[RDFization]]
+# Groups
+* [[PubAnnotation system]]
+* [[RDFization]]
+* [[Corpora]]
 
 # Some links:
 
