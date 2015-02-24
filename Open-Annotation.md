@@ -101,3 +101,4 @@ Output:
 Issues:
 * Not correctly using prefixes for namespaces [technical issue]
 * Working on relations -- somewhat tricky because I want to change the semantics of how events are represented as compared to PubAnnotation (because PubAnnotation annotates the trigger word of an event alone as the event) [modelling issue]
+* Got Named Graphs working but the order/organization is a little funny [technical issue]
