@@ -2,7 +2,7 @@
  * Members: Atsuko Yamaguchi, Toshiaki Tokimatsu
  * KNaPSAcK: a database of metabolites and organisms (mainly plants and microbes).   
                           http://kanaya.naist.jp/knapsack_jsp/top.html
-   *  Problem: 50,899 metabolite and 109,820 species-metabolite pairs are in KNApSAcK database. Average species-metabolite pairs per metabolite is only about two. We would like to know as many organisms as possible (for industrialization, etc). 
+   *  Problem: 50,899 metabolite and 109,820 species-metabolite pairs are in KNApSAcK database. Average species-metabolite pairs per metabolite is only about two. We would like to know as many organisms as possible (for mass productions, etc). 
    * Solution: We will try to add information from annotated abstracts.
    * Annotation: PubTator (http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/)
                         tmChem (through PubTator)
