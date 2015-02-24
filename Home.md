@@ -1,4 +1,3 @@
-BLAH 2015
 # Some links:
 
 ## PubAnnotation
