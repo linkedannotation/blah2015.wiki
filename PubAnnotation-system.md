@@ -1,4 +1,3 @@
-# Goals
 ## system improvements
 * to include the vernocular titles in the pubannotation documents. (suggestion from Pierre) [Done]
 
