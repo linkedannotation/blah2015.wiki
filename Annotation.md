@@ -5,10 +5,13 @@ Targeted set of drugs: Adderall, Ritalin, Modafinil, Adrafinil, Armodafinil, Cit
 Targeted articles: Europe PMC (http://europepmc.org/)
 
 Pipeline:
-1) Drug based article filtering (done) \\
-2) Patient descriptor identification (in progress) \\
-3) Phenotypes identification (in progress) \\
-4) Article sentence annotation (in progress) \\
+1) Drug based article filtering (done)
+
+2) Patient descriptor identification (in progress)
+
+3) Phenotypes identification (in progress)
+
+4) Article sentence annotation (in progress)
 
 Pipeline Technical details:
 1) Drug-based filtering: via NCBO Annotator of Europe PMC abstracts (code: https://github.com/jmbanda/BLAH2015)
