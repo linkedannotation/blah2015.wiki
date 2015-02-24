@@ -5,13 +5,18 @@ Targeted set of drugs: Adderall, Ritalin, Modafinil, Adrafinil, Armodafinil, Cit
 Targeted articles: Europe PMC (http://europepmc.org/)
 
 Pipeline:
-* Drug based article filtering
-* Phenotypes identification
-* Patient descriptor identification
-* Sentences Annotation
+1) Drug based article filtering (done)
+2) Patient descriptor identification (in progress)
+3) Phenotypes identification (in progress)
+4) Article sentence annotation (in progress)
 
+Pipeline Technical details:
+1) Drug-based filtering: via NCBO Annotator of Europe PMC abstracts (code: https://github.com/jmbanda/BLAH2015)
+2) Patient descriptor identification (Simple Rule Language tool - in progress)
+3) Phenotype identification (Python/Unitex hybrid, to be designed Wednesday morning based on dictionary)
+4) Article sentence annotation (BRAT rapid annotation tool - in progress) 
 
-Issues:
+Potential issues:
 * identify the article ID needed to retrieve the article (EPMC provides many Ids for the same article)
 * Define the list of patient descriptors
-* Phenominer's list of phenotypes is quite specific: How well can we match them in our set of articles?
+* Phenomine's list of phenotypes is quite specific: How well can we match them in our set of articles?
