@@ -20,6 +20,5 @@
                 * Convert KNapSAcK ID->KEGG compound ID->PubChem or ChEBI
                 * Convert MeSH->PubChem
                 * Compare two IDs.
-             * Problem: Because of stereoisomers, ID conversion is not one-to-one
-                                                 function.
+             * Problem: Because of stereoisomers, ID conversion is not one-to-one mapping.
       * 2. Consider how to narrow down candidate papers (Future work).
