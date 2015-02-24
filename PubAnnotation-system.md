@@ -1,14 +1,14 @@
 # Goals
 ## system improvements
-* to include the vernocular titles in the pubannotation documents. (request from Pierre) [Done]
+* to include the vernocular titles in the pubannotation documents. (suggestion from Pierre) [Done]
 
 ## tools
-* tools github: https://github.com/pubannotation/pubannotation-tools
+* to prepare a github repository to share pubannotation-related tools
+** github: https://github.com/pubannotation/pubannotation-tools
 
 ## documentation
-
-* home: http://pubannotation.org
-* github: https://github.com/pubannotation/pubannotation
+* discontinuous spans (suggestion from Pierre)
+* formal specification of PubAnnotation JSON format (suggestion from Chen)
 
 
 
