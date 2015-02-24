@@ -4,7 +4,7 @@
 
 * proteins
   * [uniprot] http://identifiers.org/protein 
-* Subcellular localitations
+* Subcellular localizations
   * [GO] http://identifiers.org/go
 * Organisms
   * [NCBI Taxonomy] http://identifiers.org/taxonomy
