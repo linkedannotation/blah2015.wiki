@@ -19,3 +19,4 @@
 * Phenotypes
   * [PhenoMiner??]
   * [Mammalian Phenotype Ontology] http://www.informatics.jax.org/searches/MP_form.shtml
+  * [Human Phenotype Ontology] http://www.human-phenotype-ontology.org/
