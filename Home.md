@@ -1,6 +1,12 @@
 BLAH 2015
 # Some links:
 
+## PubAnnotation
+* home: http://pubannotation.org
+* github: https://github.com/pubannotation/pubannotation
+* tools github: https://github.com/pubannotation/pubannotation-tools
+
+## RDFization
 * Open Annotation specification http://www.openannotation.org/spec/core/
 * JSON-LD: http://json-ld.org/
 
