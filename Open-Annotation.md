@@ -4,8 +4,13 @@ Here is a sample input/output, reflecting the current status.
 
 Input (with "text" removed for ease of reading):
 ~~~sparql
-{"target":"http://pubannotation.org/docs/sourcedb/PMC/sourceid/48141/divs/9","project":"http://pubannotation.org/projects/BioHackathon%202014","denotations":[{"id":"T1","span":{"begin":28,"end":40},"obj":"cellular_component_new_Instance_10259"},{"id":"T2","span":{"begin":45,"end":57},"obj":"cellular_component_new_Instance_10266"},{"id":"T3","span":{"begin":156,"end":168},"obj":"cellular_component_new_Instance_10271"},{"id":"T4","span":{"begin":315,"end":327},"obj":"cellular_component_new_Instance_10276"}]}
-~~~sparql
+{"target":"http://pubannotation.org/docs/sourcedb/PMC/sourceid/48141/divs/9",
+"project":"http://pubannotation.org/projects/BioHackathon%202014",
+"denotations":[{"id":"T1","span":{"begin":28,"end":40},"obj":"cellular_component_new_Instance_10259"},
+{"id":"T2","span":{"begin":45,"end":57},"obj":"cellular_component_new_Instance_10266"},
+{"id":"T3","span":{"begin":156,"end":168},"obj":"cellular_component_new_Instance_10271"},
+{"id":"T4","span":{"begin":315,"end":327},"obj":"cellular_component_new_Instance_10276"}]}
+~~~
 
 Output:
 ~~~sparql
@@ -91,4 +96,4 @@ Output:
 {
 	<http://pubannotation.org/PMC-48141-9-Ann-4> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T4> .
 }
-~~~sparql
+~~~
