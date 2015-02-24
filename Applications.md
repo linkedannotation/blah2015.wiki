@@ -1,0 +1,23 @@
+* Reinforcement and supplement of data of KNaPSAcK adding references that may include chemical compounds and species.
+ *  KNaPSAcK: a database of metabolites and organisms (mainly plants and microbes).   
+                          http://kanaya.naist.jp/knapsack_jsp/top.html
+   *  Problem: 50,899 metabolite and 109,820 species-metabolite pairs are in KNApSAcK database. Average species-metabolite pairs per metabolite is only about two. We would like to know as many organisms as possible (for industrialization, etc). 
+   * Solution: We will try to add information from annotated abstracts.
+   * Annotation: PubTator (http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/)
+                        tmChem (through PubTator)
+   * Method: 
+      * 1. Extract papers that contain both chemical names and organisms.
+      * 2. Compute correspondence between chemical ID of KNaPSAcK and 
+                       MeSH/ChEBI (that are used in PubTator)
+      * 3. Manually check of these paper list?
+   * TODO: 
+      * 1. Check of the coverage of annotations of chemical compounds included in
+                     KNapSAcK (A goal of this hackathon).
+         * 1-1. How to link from KNapSAcK ID to MeSH/ChEBI?
+             * plan: 
+                * Convert KNapSAcK ID->KEGG compound ID->PubChem or ChEBI
+                * Convert MeSH->PubChem
+                * Compare two IDs.
+             * Problem: Because of stereoisomers, ID conversion is not one-to-one
+                                                 function.
+      * 2. Consider how to narrow down candidate papers (Future work).
