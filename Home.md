@@ -1,7 +1,7 @@
 # Groups
 * [[PubAnnotation system]]
+* [[Corpora]]
 * [[RDFization]]
 * [[Vocabulary concensus]]
-* [[Corpora]]
 * [[Annotation]]
 * [[Applications]]
