@@ -2,6 +2,6 @@
 * [[PubAnnotation system]]
 * [[Corpora]]
 * [[RDFization]]
-* [[Vocabulary concensus]]
+* [[Vocabulary consensus]]
 * [[Annotation]]
 * [[Applications]]
