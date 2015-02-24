@@ -7,11 +7,11 @@
    * Annotation: 
       * PubTator (http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/)
       * tmChem (through PubTator)
-   * Method: 
-      * 1. Extract papers that contain both chemical names and organisms.
+   * Outline of our method: 
+      * 1. Extract papers that contain both chemical names and organisms using annotations.
       * 2. Compute correspondence between chemical ID of KNaPSAcK and 
                        MeSH/ChEBI (that are used in PubTator)
-      * 3. Manually check of these paper list?
+      * 3. Manually check of these paper list
    * TODO: 
       * 1. Check of the coverage of annotations of chemical compounds included in
                      KNapSAcK (A goal of this hackathon).
