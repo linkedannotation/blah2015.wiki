@@ -3,3 +3,4 @@
 * [[RDFization]]
 * [[Corpora]]
 * [[Annotation]]
+* [[Applications]]
