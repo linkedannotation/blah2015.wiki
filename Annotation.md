@@ -1,6 +1,7 @@
 # Annotation
 
 Targeted set of drugs: Adderall, Ritalin, Modafinil, Adrafinil, Armodafinil, Citalopram, Escitalopram, Paroxetine, Fluoxetine, Fluvoxamine, Sertraline, 
+
 Targeted articles: Europe PMC (http://europepmc.org/)
 
 Pipeline:
