@@ -16,7 +16,9 @@ Output:
 ~~~sparql
 
 {
-	<http://pubannotation.org/PMC-48141-9-Ann-1> a <http://www.w3.org/ns/oa#annotation> .
+	<http://pubannotation.org/PMC-48141-9-Ann-1> a <http://www.w3.org/ns/oa#annotation> ;
+		<http://www.w3.org/ns/oa#serializedBy> <http://pubannotation.org> ;
+		<http://www.w3.org/ns/oa#motivatedBy> <http://www.w3.org/ns/oa#tagging> .
 	
 	<http://pubannotation.org/PMC-48141-9-S28-40> a <http://www.w3.org/ns/oa#TextPositionSelector> ;
 		<http://www.w3.org/ns/oa#start> "28"^^<http://www.w3.org/2001/XMLSchema#int> ;
@@ -36,7 +38,9 @@ Output:
 {
 	<http://pubannotation.org/PMC-48141-9-Ann-1> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T1> .
 	
-	<http://pubannotation.org/PMC-48141-9-Ann-2> a <http://www.w3.org/ns/oa#annotation> .
+	<http://pubannotation.org/PMC-48141-9-Ann-2> a <http://www.w3.org/ns/oa#annotation> ;
+		<http://www.w3.org/ns/oa#serializedBy> <http://pubannotation.org> ;
+		<http://www.w3.org/ns/oa#motivatedBy> <http://www.w3.org/ns/oa#tagging> .
 	
 	<http://pubannotation.org/PMC-48141-9-S45-57> a <http://www.w3.org/ns/oa#TextPositionSelector> ;
 		<http://www.w3.org/ns/oa#start> "45"^^<http://www.w3.org/2001/XMLSchema#int> ;
@@ -56,7 +60,9 @@ Output:
 {
 	<http://pubannotation.org/PMC-48141-9-Ann-2> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T2> .
 	
-	<http://pubannotation.org/PMC-48141-9-Ann-3> a <http://www.w3.org/ns/oa#annotation> .
+	<http://pubannotation.org/PMC-48141-9-Ann-3> a <http://www.w3.org/ns/oa#annotation> ;
+		<http://www.w3.org/ns/oa#serializedBy> <http://pubannotation.org> ;
+		<http://www.w3.org/ns/oa#motivatedBy> <http://www.w3.org/ns/oa#tagging> .
 	
 	<http://pubannotation.org/PMC-48141-9-S156-168> a <http://www.w3.org/ns/oa#TextPositionSelector> ;
 		<http://www.w3.org/ns/oa#start> "156"^^<http://www.w3.org/2001/XMLSchema#int> ;
@@ -76,7 +82,9 @@ Output:
 {
 	<http://pubannotation.org/PMC-48141-9-Ann-3> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T3> .
 	
-	<http://pubannotation.org/PMC-48141-9-Ann-4> a <http://www.w3.org/ns/oa#annotation> .
+	<http://pubannotation.org/PMC-48141-9-Ann-4> a <http://www.w3.org/ns/oa#annotation> ;
+		<http://www.w3.org/ns/oa#serializedBy> <http://pubannotation.org> ;
+		<http://www.w3.org/ns/oa#motivatedBy> <http://www.w3.org/ns/oa#tagging> .
 	
 	<http://pubannotation.org/PMC-48141-9-S315-327> a <http://www.w3.org/ns/oa#TextPositionSelector> ;
 		<http://www.w3.org/ns/oa#start> "315"^^<http://www.w3.org/2001/XMLSchema#int> ;
@@ -96,6 +104,7 @@ Output:
 {
 	<http://pubannotation.org/PMC-48141-9-Ann-4> <http://www.w3.org/ns/oa#hasBody> <http://pubannotation.org/PMC-48141-9-T4> .
 }
+
 ~~~
 
 Issues:
