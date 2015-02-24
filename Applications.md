@@ -13,7 +13,7 @@
                        MeSH/ChEBI (that are used in PubTator)
       * 3. Manually check of these papers (or automatic support?)
    * TODO: 
-      * 1. Check of the coverage of annotations of chemical compounds included in
+      * 1. Estimate the cover ratio of chemical compounds appearing in annotations to those included in
                      KNapSAcK (A goal of this hackathon).
          * 1-1. How to link from KNapSAcK ID to MeSH/ChEBI?
              * plan: 
