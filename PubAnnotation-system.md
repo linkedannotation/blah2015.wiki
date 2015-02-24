@@ -2,7 +2,7 @@
 * home: http://pubannotation.org
 
 ## system improvements
-* to include the vernocular titles in the pubannotation documents. (suggestion from Pierre) [Done]
+* to include the vernacular titles in the pubannotation documents. (suggestion from Pierre) [Done]
 
 ## tools
 * to prepare a github repository to share pubannotation-related tools
