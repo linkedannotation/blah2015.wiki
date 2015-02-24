@@ -6,6 +6,7 @@
    * Solution: We will try to add information from annotated abstracts.
    * Annotation: 
       * PubTator (http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/)
+         * Sample data in pubannotation.org (http://pubannotation.org/projects/pubtator-sample)
       * tmChem (through PubTator)
    * Outline of our method: 
       * 1. Extract papers that contain both chemical names and organisms using annotations.
