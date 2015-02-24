@@ -1,3 +1,6 @@
+## related links
+* home: http://pubannotation.org
+
 ## system improvements
 * to include the vernocular titles in the pubannotation documents. (suggestion from Pierre) [Done]
 
