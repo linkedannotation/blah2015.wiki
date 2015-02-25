@@ -15,9 +15,9 @@ The alignment between the event types and the elements with the ontologies will
 * Use existing corpora of relation extraction for knowledge retrieval with higher information granularity
 
 This information may assist
-extraction of information with higher granularities
-event normalization
-integrate curated knowledge in biological semantic resources with NLP-based knowledge retrieval.
+* extraction of information with higher granularities
+* event normalization
+* integrate curated knowledge in biological semantic resources with NLP-based knowledge retrieval.
 
 # Ontologies
 Selection of the ontologies starts with those, which are general and systematic. Now I start with Gene Ontology (GO) and Systems Biology Ontology (SBO).
@@ -34,6 +34,8 @@ BioModels.net qualifiers are used for describing the relations between event
 
 ## Gene expression
 As Gene Expression is a series events rather than a single activity at molecular level, it is annotated with Gene expression (GO:0010467) under Biological Process.
+
+
 
 ## Transcription
 As Transcription is a series events rather than a single activity at molecular level, it is annotated with transcription, DNA-templated (GO:0006351) under Biological Process.
