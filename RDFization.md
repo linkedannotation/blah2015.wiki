@@ -8,7 +8,7 @@
 * JSON-LD: http://json-ld.org/
 
 ### presentations
-* Sampo: [sharing annotations better](weaver.nlplab.org/~smp/sharing-annotations-better.pdf) (Tuesday)
+* Sampo: [sharing annotations better](http://weaver.nlplab.org/~smp/sharing-annotations-better.pdf) (Tuesday)
 
 ## Text Annotation (TAO)
 
