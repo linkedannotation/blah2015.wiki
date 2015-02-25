@@ -3,9 +3,9 @@ Karin has been working on implementing a translation tool for PubAnnotation JSON
 
 Issues:
 * Not correctly using prefixes for namespaces [technical issue]
-* Got Named Graphs working but the order/organization is a little funny [technical issue]
+* Got Named Graphs working but the order/organization of the output statements is a little funny [technical issue]
+* The modelling of relations is not right ... still working on it. [modelling issue]
 * Integration with NanoPublications pending [modelling issue]
-* The modelling of relations is not right ... still working on it.
 
 Here is a sample input/output for entities, reflecting the current status.
 
