@@ -3,6 +3,7 @@
 
 ## system improvements
 * to include the vernacular titles in the pubannotation documents. (suggestion from Pierre) [Done]
+* use text alignment to automatically translate annotation coordinates between different parsed versions of the same document. (suggestion from Lars)
 
 ## tools
 * to prepare a github repository to share pubannotation-related tools
