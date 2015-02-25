@@ -16,4 +16,5 @@
 * Must clearly specify how to write an entity/span that is normalized to 2 or more objects:
   * After discussion in the hackaton, the consensus seems to be to repeat the span object
 * Analogously as before, must specify how to write relations of entities (for which at least one has 2 or more normalizations):
-* Following previous possible solution, the solution here would be to repeat the relation objects too? However, what if the 2 entities are normalized to 2 or more objects, in this case we would have n*n relation objects...
+  * Following previous possible solution, the solution here would be to repeat the relation objects too? However, what if the 2 entities are normalized to 2 or more objects, in this case we would have n*m relation objects...
+* REST API for deleting documents / annotations ?
