@@ -2,6 +2,7 @@
 * [[PubAnnotation system]]
 * [[Corpora]]
 * [[RDFization]]
+* [[Aligning BioNLP’13 GE event types and elements with the ontologies]]
 * [[Vocabulary consensus]]
 * [[Annotation]]
 * [[Applications]]
