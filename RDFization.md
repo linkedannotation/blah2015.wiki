@@ -23,7 +23,7 @@ curl -X PUT -i -H 'Content-Type: application/json' -d '{'\
 '"hasBody": "http://example.org/foo",'\
 '"hasTarget": "http://example.org/doc.txt#char=0,10"'\
 '}' \
-http://127.0.0.1:5000/annotations
+http://127.0.0.1:5000/annotations/1
 ```
 
 Retrieve in JSON-LD:
