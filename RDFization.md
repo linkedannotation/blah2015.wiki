@@ -10,6 +10,34 @@
 ### presentations
 * Sampo: [sharing annotations better](http://weaver.nlplab.org/~smp/sharing-annotations-better.pdf) (Tuesday)
 
+### Restful Open Annotation server (Sampo, Pontus)
+
+* https://github.com/spyysalo/restful-oa
+* Implemented: RESTful access to in-memory storage of JSON-LD annotations
+
+Store annotation in JSON-LD:
+
+```
+curl -X PUT -i -H 'Content-Type: application/json' -d '{'\
+'"@id": "1", '\
+'"hasBody": "http://example.org/foo",'\
+'"hasTarget": "http://example.org/doc.txt#char=0,10"'\
+'}' \
+http://127.0.0.1:5000/annotations
+```
+
+Retrieve in JSON-LD:
+
+```
+curl -X GET -i -H 'Accept: application/ld+json' http://127.0.0.1:5000/annotations/1
+```
+
+Retrieve in RDF/XML:
+
+```
+curl -X GET -i -H 'Accept: application/rdf+xml' http://127.0.0.1:5000/annotations/1
+```
+
 ## Text Annotation (TAO)
 
 
