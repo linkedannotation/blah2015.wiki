@@ -35,8 +35,8 @@
       * LocText (https://www.tagtog.net/-corpora/loctext)
          * Sample data in pubannotation.org (http://pubannotation.dbcls.jp/projects/LocText)
    * Outline of our method: 
-      * 1. Make a ProteinID-PMID correspondence table from LocText annotation
-      * 2. Retrieve protein and peptide list from PRIDE API (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
-      * 3. Show summary and detail protein page including evidenced abstract and detected peptides
+      1. Make a ProteinID-PMID correspondence table from LocText annotation
+      2. Retrieve protein and peptide list from PRIDE API (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
+      3. Show summary and detail protein page including evidenced abstract and detected peptides
    * TODO: 
       * 
