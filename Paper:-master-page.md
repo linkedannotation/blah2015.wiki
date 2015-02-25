@@ -1,8 +1,40 @@
-Each group should plan to contribute a section of the paper.  Here are links to pages for each group to use for their contributions.
+# Abstract
 
-* [[Paper: PubAnnotation system]]
-* [[Paper: Corpora]]
-* [[Paper: RDFization]]
-* [[Paper: Vocabulary consensus]]
-* [[Paper: Annotation]]
-* [[Paper: Applications]]
+# Introduction
+
+* PubAnnotation system
+* Corpora
+* RDFization
+* Vocabulary consensus
+* Annotation
+* Applications
+
+# Materials and methods
+
+* Overall
+* PubAnnotation system
+* Corpora
+* RDFization
+* Vocabulary consensus
+* Annotation
+* Applications
+
+# Results
+
+* Overall
+* PubAnnotation system
+* Corpora
+* RDFization
+* Vocabulary consensus
+* Annotation
+* Applications
+
+# Discussion
+
+* Overall
+* PubAnnotation system
+* Corpora
+* RDFization
+* Vocabulary consensus
+* Annotation
+* Applications
