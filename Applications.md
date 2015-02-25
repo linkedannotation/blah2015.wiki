@@ -35,17 +35,8 @@
       * LocText (https://www.tagtog.net/-corpora/loctext)
          * Sample data in pubannotation.org (http://pubannotation.dbcls.jp/projects/LocText)
    * Outline of our method: 
-      * 1. Extract papers that contain both chemical names and organisms using annotations.
-      * 2. Compute correspondence between chemical ID of KNaPSAcK and 
-                       MeSH/ChEBI (that are used in PubTator)
-      * 3. Manually check these papers (or automatic support?)
+      * 1. Make a ProteinID-PMID correspondence table from LocText annotation
+      * 2. Retrieve protein and peptide list from PRIDE API (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
+      * 3. Show summary and detail protein page including evidenced abstract and detected peptides
    * TODO: 
-      * 1. Estimate the cover ratio of chemical compounds appearing in annotations to those included in
-                     KNapSAcK (A goal of this hackathon).
-         * 1-1. How to link from KNapSAcK ID to MeSH/ChEBI?
-             * plan: 
-                * Convert KNapSAcK ID->KEGG compound ID->PubChem or ChEBI
-                * Convert MeSH->PubChem
-                * Compare two IDs.
-             * Problem: Because of stereoisomers, ID conversion is not one-to-one mapping.
-      * 2. Consider how to narrow down candidate papers (Future work).
+      * 
