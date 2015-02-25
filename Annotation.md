@@ -20,3 +20,17 @@ Potential issues:
 * identify the article ID needed to retrieve the article (EPMC provides many Ids for the same article)
 * Define the list of patient descriptors
 * Phenomine's list of phenotypes is quite specific: How well can we match them in our set of articles?
+
+# Annotation of CRAFT corpus with PhenoMiner terms
+
+
+
+Task list
+
+* 0) Download CRAFT and PhenoMiner term list on GitHub (https://github.com/nhcollier/PhenoMiner) -- done
+* 1) Automated matching on CRAFT texts to suggest potential terms from the PhenoMiner  -- Currently in progress
+* 2) Manual annotation step using CRAFT in BRAT and the suggested candidate term annotations from stage (1) 
+
+Potential issues:
+* 1) Exact term matching needs to be more flexible (may miss disjointed terms)
+
