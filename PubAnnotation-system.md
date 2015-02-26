@@ -21,7 +21,7 @@
 
 ## howto
 * represent what BRAT calls a _normalization_ annotation
-  * the easiest is to use a _modification_ annotation in PubAnnotation:
+  * a possible solution in PubAnnotation would be to add the normalization value as a second _denotation_, and to use a _relation_ annotation to link the two denotations:
 * BRAT:
 ~~~sparql
 T4      DISO 66 82      cancer de vessie
@@ -32,5 +32,10 @@ N4      Reference T4 UMLS:C0005684      Malignant neoplasm of urinary bladder
 
     "denotations": [
         {"id": "T4", "span": {"begin": 66, "end": 82}, "obj": "DISO"}
+        {"id": "T4c", "span": {"begin": 66, "end": 82}, "obj": "UMLS:C0005684"}
     ]
+   "relations": [
+        {"id": "R1", "subj": "T4", "pred": "Normalization", "obj": "T4c"}
+   ]
+
 ~~~
