@@ -12,3 +12,8 @@
 
 * [QFMC MEDLINE](http://pubannotation.org/projects/QFMC%20MEDLINE)([sample](http://pubannotation.org/projects/QFMC%20MEDLINE/docs/sourcedb/PubMed/sourceid/10051979))
 
+* CHEMDNER
+
+* EVEX (test)
+
+* BELL (test)
