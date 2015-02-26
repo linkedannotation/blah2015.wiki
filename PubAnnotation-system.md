@@ -18,3 +18,6 @@
 * Analogously as before, must specify how to write relations of entities (for which at least one has 2 or more normalizations):
   * Following previous possible solution, the solution here would be to repeat the relation objects too? However, what if the 2 entities are normalized to 2 or more objects, in this case we would have n*m relation objects...
 * REST API for deleting documents / annotations ?
+
+## howto
+* represent what BRAT calls a _normalization_ annotation
