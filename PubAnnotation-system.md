@@ -40,3 +40,8 @@ N4      Reference T4 UMLS:C0005684      Malignant neoplasm of urinary bladder
    ]
 
 ~~~
+
+## ToDo
+
+* discontinuous span annotation
+* entity description at various levels
