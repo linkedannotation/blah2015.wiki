@@ -9,6 +9,8 @@
 * to prepare a github repository to share pubannotation-related tools
   * github: https://github.com/pubannotation/pubannotation-tools
 
+* [PubDictionaries](http://pubdictionaries.org)
+
 ## documentation
 * discontinuous spans (suggestion from Pierre)
 * formal specification of PubAnnotation JSON format (suggestion from Chen)
