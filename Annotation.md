@@ -13,7 +13,7 @@ Pipeline:
 Pipeline Technical details:
 * 1) Drug-based filtering: via NCBO Annotator of Europe PMC abstracts (code: https://github.com/jmbanda/BLAH2015)
 * 2) Patient descriptor identification (Simple Rule Language tool - in progress)
-* 3) Phenotype identification (Python/Unitex hybrid, to be designed Wednesday morning based on dictionary)
+* 3) Phenotype identification (Python dictionary-based tool available)
 * 4) Article sentence annotation (BRAT rapid annotation tool - in progress) 
 
 Potential issues:
