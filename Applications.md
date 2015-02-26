@@ -24,8 +24,17 @@
              * Problem: Because of stereoisomers, ID conversion is not one-to-one mapping.
       * 2. Consider how to narrow down candidate papers (Future work).
    * What we did:
-      * Comparing papers manually selected to construct KNapSAcK 
-
+      * We compared papers manually selected to construct KNapSAcK with papers including both chemical names and organism name in annotated abstract.
+        * 1. The number of papers including chemical names: 9547412
+        * 2. The number of papers including organism names: 12599725
+        * 3. The intersection of 1 and 2: 6318259
+        * 4. The number of papers having pubmed ID for 1000 reference papers of KNapSAcK: 158
+        * 5. The intersection of 3 and 4: 47    (it is not so good but not so bad...)
+      * TODO:
+        * To read the abstracts of 111 papers to know why the chemical name / organism in the papers are not annotated by PubTator
+           * Chemical names/organisms might not be written in abstact. Or there may be another reason.
+        * To compare 
+        
 ***
 * Reinforcement and supplement of data of PRIDE adding references that may include proteins.
  * Members: Shin Kawano
