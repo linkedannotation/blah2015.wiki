@@ -23,6 +23,8 @@
                 * Compare two IDs.
              * Problem: Because of stereoisomers, ID conversion is not one-to-one mapping.
       * 2. Consider how to narrow down candidate papers (Future work).
+   * What we did:
+      * Comparing papers manually selected to construct KNapSAcK 
 
 ***
 * Reinforcement and supplement of data of PRIDE adding references that may include proteins.
