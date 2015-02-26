@@ -88,7 +88,7 @@ The OA response looks like this:
       "hasBody": "http://purl.obolibrary.org/obo/GO_0000806",
       "hasTarget": "/documents/11532192.txt#char=18625,18630"
     },
-    ...
+    //...
 ```
 
 * Display document & annotations via the tagtog interface
