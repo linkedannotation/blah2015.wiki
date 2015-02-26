@@ -58,6 +58,13 @@ curl http://127.0.0.1:5000/annotations/1?format=rdf
 
 ### Restful Open Annotation tagtog client (Juan Miguel)
 
+Building on the restful OA server by Sampo & Pontus, I implemented an OA proof-of-concept client in tagtog. The taken steps are:
+
+* Listen to document submission by the user via the interface
+* Call the restful OA server to get the document's text & annotations
+* Convert the text & annotations formats to the internal tagtog's format
+* Display document & annotations via the tagtog interface
+
 ## Text Annotation (TAO)
 
 
