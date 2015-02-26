@@ -1,9 +1,9 @@
 ## corpora upload on PubAnnotation
 * [NCBIDiseaseCorpus](http://pubannotation.org/projects/NCBIDiseaseCorpus) ([sample](http://textae.pubannotation.org/editor.html?mode=editor&target=http://pubannotation.org/projects/NCBIDiseaseCorpus/docs/sourcedb/PubMed/sourceid/10021369/annotations.json))
 
-* [LocText](http://pubannotation.org/projects/LocText)
+* [LocText](http://pubannotation.org/projects/LocText) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/LocText/docs/sourcedb/PubMed/sourceid/10072396/annotations.json))
 
-* [CoMAGC](http://pubannotation.org/projects/CoMAGC)
+* [CoMAGC](http://pubannotation.org/projects/CoMAGC) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/CoMAGC/docs/sourcedb/PubMed/sourceid/10067845/spans/1983-2182/annotations.json))
 
 * [CRAF](http://pubannotation.org/projects/craft) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/craft/docs/sourcedb/PMC/sourceid/1064854/divs/0/annotations.json))
 
