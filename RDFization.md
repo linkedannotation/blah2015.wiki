@@ -48,6 +48,8 @@ Retrieve in RDF/XML:
 curl -X GET -i -H 'Accept: application/rdf+xml' http://127.0.0.1:5000/annotations/1
 ```
 
+or
+
 ```
 curl http://127.0.0.1:5000/annotations/1?format=rdf
 ```
