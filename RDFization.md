@@ -13,6 +13,7 @@
 ### RDF conversion (JSON-LD)
 
 * PubAnnotation: https://github.com/spyysalo/pubannotation.py
+* Brat-flavored standoff: https://github.com/spyysalo/standoff2pa (EVEX DB, LAW-ID, etc.)
 * Knowtator XML: https://github.com/spyysalo/knowtator2oa
 * Penn Treebank: https://github.com/spyysalo/ptb2oa
 
