@@ -89,6 +89,7 @@ The OA response looks like this:
       "hasTarget": "/documents/11532192.txt#char=18625,18630"
     },
     //...
+}
 ```
 
 * Display document & annotations via the tagtog interface
