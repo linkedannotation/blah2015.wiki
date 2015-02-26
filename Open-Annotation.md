@@ -6,12 +6,16 @@ Issues:
 * Not correctly using prefixes for namespaces [technical issue]
 * Integration with [NanoPublications](http://nanopub.org/guidelines/working_draft/) pending  [modelling issue]
 ** should be straightforward: introduce a nanopublication that has the assertion graph as its assertion.
+* Code brittle
+** makes assumptions about structure of PubAnnotation document URIs
+** makes assumptions about namespaces for relations (conversion of Entity and Relation labels should be configured)
+** selection of "primary" assertion for insertion of a relation is hard-code to select 'object' target
+* Currently, 'event' annotations target only the trigger word of the annotation as their span, but their body contains all relevant statements associated with the event.
 
 Here is a sample input/output for entities and relations, reflecting the current status.
 
 The text spans are represented with a http://www.w3.org/ns/oa#TextPositionSelector and the bodies of the annotations are represented with a named graph containing all of the statements associated with the annotation -- an assertion in NanoPublication terminology.
 
-Currently, 'event' annotations target only the trigger word of the annotation as their span, but their body contains all relevant statements associated with the event.
 
 Input (with "text" removed for ease of reading):
 ~~~sparql
