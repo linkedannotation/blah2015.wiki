@@ -8,3 +8,6 @@
 * [CRAF](http://pubannotation.org/projects/craft) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/craft/docs/sourcedb/PMC/sourceid/1064854/divs/0/annotations.json))
 
 * [CRAFT treebank](http://pubannotation.org/projects/CRAFT-treebank) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/CRAFT-treebank/docs/sourcedb/PMC/sourceid/1084331/divs/0/annotations.json))
+
+* [QFMC MEDLINE](http://pubannotation.org/projects/QFMC%20MEDLINE)([sample](http://pubannotation.org/projects/QFMC%20MEDLINE/docs/sourcedb/PubMed/sourceid/10051979))
+
