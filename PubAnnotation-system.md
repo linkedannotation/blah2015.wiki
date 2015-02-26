@@ -22,17 +22,15 @@
 ## howto
 * represent what BRAT calls a _normalization_ annotation
   * the easiest is to use a _modification_ annotation in PubAnnotation:
-  * BRAT:
-
-`T4      DISO 66 82      cancer de vessie`
-
-`N4      Reference T4 UMLS:C0005684      Malignant neoplasm of urinary bladder`
-
+* BRAT:
+~~~sparql
+T4      DISO 66 82      cancer de vessie
+N4      Reference T4 UMLS:C0005684      Malignant neoplasm of urinary bladder
+~~~
   * PubAnnotation:
+~~~sparql
 
-`    "denotations": [`
-
-`        {"id": "T4", "span": {"begin": 66, "end": 82}, "obj": "DISO"},`
-
-`    ]`
-
+    "denotations": [
+        {"id": "T4", "span": {"begin": 66, "end": 82}, "obj": "DISO"}
+    ]
+~~~
