@@ -12,8 +12,10 @@
 
 * [QFMC MEDLINE](http://pubannotation.org/projects/QFMC%20MEDLINE)([sample](http://pubannotation.org/projects/QFMC%20MEDLINE/docs/sourcedb/PubMed/sourceid/10051979))
 
+* [EVEX-test](http://pubannotation.org/projects/EVEX-test) ([Sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/EVEX-test/docs/sourcedb/PubMed/sourceid/10022455/annotations.json))
+
+* [BELL](http://pubannotation.org/projects/2015-BEL-Sample) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/2015-BEL-Sample/docs/sourcedb/PubMed/sourceid/2760054/annotations.json))
+
 * CHEMDNER
 
-* EVEX (test)
 
-* BELL (test)
