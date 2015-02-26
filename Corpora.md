@@ -1,4 +1,4 @@
-## corpora upload on PubAnnotation
+## corpora contributed during BLAH
 * [NCBIDiseaseCorpus](http://pubannotation.org/projects/NCBIDiseaseCorpus) ([sample](http://textae.pubannotation.org/editor.html?mode=editor&target=http://pubannotation.org/projects/NCBIDiseaseCorpus/docs/sourcedb/PubMed/sourceid/10021369/annotations.json))
 
 * [LocText](http://pubannotation.org/projects/LocText) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/LocText/docs/sourcedb/PubMed/sourceid/10072396/annotations.json))
