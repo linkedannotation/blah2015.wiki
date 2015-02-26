@@ -10,6 +10,10 @@
 ### presentations
 * Sampo: [sharing annotations better](http://weaver.nlplab.org/~smp/sharing-annotations-better.pdf) (Tuesday)
 
+### pubannotation.py RDF conversion (JSON-LD)
+
+* https://github.com/spyysalo/pubannotation.py
+
 ### Restful Open Annotation server (Sampo, Pontus)
 
 * https://github.com/spyysalo/restful-oa
