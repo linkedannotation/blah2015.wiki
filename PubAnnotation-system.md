@@ -9,6 +9,8 @@
 * to prepare a github repository to share pubannotation-related tools
   * github: https://github.com/pubannotation/pubannotation-tools
 
+* [SPARQL search](http://query.pubannotation.org)
+
 * [PubDictionaries](http://pubdictionaries.org)
 
 ## documentation
