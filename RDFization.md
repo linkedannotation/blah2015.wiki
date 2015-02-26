@@ -62,7 +62,35 @@ Building on the restful OA server by Sampo & Pontus, I implemented an OA proof-o
 
 * Listen to document submission by the user via the interface
 * Call the restful OA server to get the document's text & annotations
+
+```
+GET http://127.0.0.1:5000/documents/${id}.txt
+GET http://127.0.0.1:5000/annotations/
+```
+
 * Convert the text & annotations formats to the internal tagtog's format
+
+The OA response looks like this:
+
+```json
+{
+  "@context": "http://www.w3.org/ns/oa-context-20130208.json",
+  "@graph": [
+    {
+      "@id": "http://127.0.0.1:5000/annotations/1",
+      "hasBody": "http://example.org/foo",
+      "hasTarget": "http://example.org/doc.txt#char=0,10"
+    },
+    {
+      "@id": "http://127.0.0.1:5000/annotations/06899e0904",
+      "@type": "oa:Annotation",
+      "annotatedBy": "http://compbio.ucdenver.edu/Hunter_lab",
+      "hasBody": "http://purl.obolibrary.org/obo/GO_0000806",
+      "hasTarget": "/documents/11532192.txt#char=18625,18630"
+    },
+    ...
+```
+
 * Display document & annotations via the tagtog interface
 
 ## Text Annotation (TAO)
