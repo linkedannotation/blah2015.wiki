@@ -10,7 +10,7 @@
 
 * [CoMAGC](http://pubannotation.org/projects/CoMAGC) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/CoMAGC/docs/sourcedb/PubMed/sourceid/10067845/spans/1983-2182/annotations.json))
 
-* [QFMC MEDLINE](http://pubannotation.org/projects/QFMC_MEDLINE)([sample](http://pubannotation.org/projects/QFMC_MEDLINE/docs/sourcedb/PubMed/sourceid/10051979))
+* [QFMC_MEDLINE](http://pubannotation.org/projects/QFMC_MEDLINE) ([sample](http://pubannotation.org/projects/QFMC_MEDLINE/docs/sourcedb/PubMed/sourceid/10051979))
 
 * [EVEX-test](http://pubannotation.org/projects/EVEX-test) ([Sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/EVEX-test/docs/sourcedb/PubMed/sourceid/10022455/annotations.json))
 
