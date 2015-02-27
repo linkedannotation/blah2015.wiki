@@ -3,7 +3,7 @@
 * The [annotations for the 832 MEDLINE citations](http://pubannotation.org/projects/QFMC_MEDLINE) have been uploaded to PubAnnotation (total: 11936 annotations, often nested)
   * Each annotated text span has both a UMLS semantic group and a UMLS Metathesaurus concept unique identifier (CUI)
   * A name space is defined for CUIs; in the visualisation, each is linked to the NLM's UMLS Metathesaurus Browser
-* Examples: [search for angine](http://pubannotation.org/projects/QFMC_MEDLINE/docs/search?utf8=%E2%9C%93&sourcedb=&sourceid=&body=angine&commit=search), [view a document](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/QFMC_MEDLINE/docs/sourcedb/PubMed/sourceid/102294/annotations.json)
+* Examples: [search for angine](http://pubannotation.org/projects/QFMC_MEDLINE/docs/search?utf8=%E2%9C%93&sourcedb=&sourceid=&body=angine&commit=search), [view a document](http://textae.pubannotation.org/editor.html?mode=view&target=http://pubannotation.org/projects/QFMC_MEDLINE/docs/sourcedb/PubMed/sourceid/102294/annotations.json)
   *    The French title (VernacularTitle) bears annotations, which can be viewed for instance in TextAE
   *    The English title is present (within square brackets), as well as the English abstract if it exists
 * Not yet in PubAnnotation:
