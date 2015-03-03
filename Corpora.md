@@ -16,6 +16,8 @@
 
 * [BELL](http://pubannotation.org/projects/2015-BEL-Sample) ([sample](http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/2015-BEL-Sample/docs/sourcedb/PubMed/sourceid/2760054/annotations.json))
 
+* Discourse
+
 * CHEMDNER
 
 
