@@ -1,9 +1,9 @@
 ## proteins
 * [uniprot] http://identifiers.org/protein
 
-## Subcellular localitations
+## Subcellular localizations / structures
 
-* [GO] http://identifiers.org/go
+* [GO-CC] http://identifiers.org/go
 
 ## Organisms
 * [NCBI Taxonomy] http://identifiers.org/taxonomy
